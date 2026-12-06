@@ -1,56 +1,18 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-06T14:46:46.466Z",
-    "lastUpdatedFormatted": "6 December 2026 at 14:46 UTC",
+    "lastUpdated": "2026-12-06T19:21:05.758Z",
+    "lastUpdatedFormatted": "6 December 2026 at 19:21 UTC",
     "sourceName": "GOV.UK Find an Apprenticeship & Teaching Vacancies in FE Colleges",
     "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeships?routeIds=9&distance=10&routePath=Location",
     "schedule": "Daily at 06:00 UTC (GitHub Actions)",
-    "totalActive": 421,
+    "totalActive": 420,
     "status": "active",
     "syncLog": [
       "Apprenticeships: 50 live vacancies fetched.",
-      "FE college jobs: 373 live vacancies fetched."
+      "FE college jobs: 372 live vacancies fetched."
     ]
   },
   "vacancies": [
-    {
-      "id": "fe-govuk-teacher-of-social-science-fixed-term-wqe-and-regent-college-group",
-      "title": "Teacher of Social Science (Fixed Term)",
-      "employer": "WQE and Regent College Group",
-      "location": "WQE and Regent College Group, University Road, Leicester, Leicestershire, LE1 7RJ",
-      "borough": "WQE and Regent College Group, University Road, Leicester, Leicestershire, LE1 7RJ",
-      "category": "FE College & Teaching",
-      "level": "FE College Lecturer / Teacher",
-      "levelCode": "FE College",
-      "discipline": "Science",
-      "salary": "Actual salary The pro-rata salary is from £20,079 to £31,028",
-      "closingDate": "2026-12-06",
-      "postedDate": "2026-11-25",
-      "epaStandard": "Further Education College (FE College, ages 16 to 99 Part time: This is a fixed term, part time 0.6FTE post until July 2027, ideally working over Monday to Wednesday and commencing as soon as possible.)",
-      "applicationUrl": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-social-science-fixed-term-wqe-and-regent-college-group",
-      "description": "Official Further Education vacancy from GOV.UK Teaching Vacancies at WQE and Regent College Group, University Road, Leicester, Leicestershire, LE1 7RJ. FE College, ages 16 to 99 Part time: This is a fixed term, part time 0.6FTE post until July 2027, ideally working over Monday to Wednesday and commencing as soon as possible..",
-      "requirements": "See the full advert on GOV.UK for qualifications and experience required.",
-      "source": "GOV.UK Teaching & FE Vacancies"
-    },
-    {
-      "id": "fe-govuk-teacher-of-health-and-social-care-wqe-and-regent-college-group",
-      "title": "Teacher of Health and Social Care",
-      "employer": "WQE and Regent College Group",
-      "location": "WQE and Regent College Group, University Road, Leicester, Leicestershire, LE1 7RJ",
-      "borough": "WQE and Regent College Group, University Road, Leicester, Leicestershire, LE1 7RJ",
-      "category": "FE College & Teaching",
-      "level": "FE College Lecturer / Teacher",
-      "levelCode": "FE College",
-      "discipline": "Health, Care & Early Years",
-      "salary": "Actual salary The pro-rata salary is from £26,772 to £41,371",
-      "closingDate": "2026-12-06",
-      "postedDate": "2026-11-19",
-      "epaStandard": "Further Education College (FE College, ages 16 to 99 Part time)",
-      "applicationUrl": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-health-and-social-care-wqe-and-regent-college-group",
-      "description": "Official Further Education vacancy from GOV.UK Teaching Vacancies at WQE and Regent College Group, University Road, Leicester, Leicestershire, LE1 7RJ. FE College, ages 16 to 99 Part time.",
-      "requirements": "See the full advert on GOV.UK for qualifications and experience required.",
-      "source": "GOV.UK Teaching & FE Vacancies"
-    },
     {
       "id": "fe-govuk-training-development-coach-engineering",
       "title": "Training & Development Coach - Engineering",
@@ -3771,6 +3733,25 @@
       "postedDate": "2026-12-04",
       "epaStandard": "Further Education College (FE College, ages 16 to 99 Full time)",
       "applicationUrl": "https://teaching-vacancies.service.gov.uk/jobs/technician-electrical",
+      "description": "Official Further Education vacancy from GOV.UK Teaching Vacancies at Waltham Forest College, Forest Road, London, E17 4JB. FE College, ages 16 to 99 Full time.",
+      "requirements": "See the full advert on GOV.UK for qualifications and experience required.",
+      "source": "GOV.UK Teaching & FE Vacancies"
+    },
+    {
+      "id": "fe-govuk-apprenticeships-recruitment-officer",
+      "title": "Apprenticeships Recruitment Officer",
+      "employer": "Waltham Forest College",
+      "location": "Waltham Forest College, Forest Road, London, E17 4JB",
+      "borough": "Waltham Forest College, Forest Road, London, E17 4JB",
+      "category": "FE College & Teaching",
+      "level": "FE College Support Staff",
+      "levelCode": "FE College",
+      "discipline": "College Support Staff",
+      "salary": "£31,302 - £33,098",
+      "closingDate": "2026-12-16",
+      "postedDate": "2026-12-06",
+      "epaStandard": "Further Education College (FE College, ages 16 to 99 Full time)",
+      "applicationUrl": "https://teaching-vacancies.service.gov.uk/jobs/apprenticeships-recruitment-officer",
       "description": "Official Further Education vacancy from GOV.UK Teaching Vacancies at Waltham Forest College, Forest Road, London, E17 4JB. FE College, ages 16 to 99 Full time.",
       "requirements": "See the full advert on GOV.UK for qualifications and experience required.",
       "source": "GOV.UK Teaching & FE Vacancies"
