@@ -1,37 +1,18 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-05T19:18:53.238Z",
-    "lastUpdatedFormatted": "5 December 2026 at 19:18 UTC",
+    "lastUpdated": "2026-12-06T14:46:46.466Z",
+    "lastUpdatedFormatted": "6 December 2026 at 14:46 UTC",
     "sourceName": "GOV.UK Find an Apprenticeship & Teaching Vacancies in FE Colleges",
     "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeships?routeIds=9&distance=10&routePath=Location",
     "schedule": "Daily at 06:00 UTC (GitHub Actions)",
-    "totalActive": 422,
+    "totalActive": 421,
     "status": "active",
     "syncLog": [
       "Apprenticeships: 50 live vacancies fetched.",
-      "FE college jobs: 374 live vacancies fetched."
+      "FE college jobs: 373 live vacancies fetched."
     ]
   },
   "vacancies": [
-    {
-      "id": "fe-govuk-industry-placement-advisor",
-      "title": "Industry Placement Advisor",
-      "employer": "North Warwickshire and South Leicestershire College",
-      "location": "North Warwickshire and South Leicestershire College, Blaby Road, South Wigston, LE18 4PH",
-      "borough": "North Warwickshire and South Leicestershire College, Blaby Road, South Wigston, LE18 4PH",
-      "category": "FE College & Teaching",
-      "level": "FE College Support Staff",
-      "levelCode": "FE College",
-      "discipline": "College Support Staff",
-      "salary": "Pay scale £15,334-£16,749",
-      "closingDate": "2026-12-06",
-      "postedDate": "2026-09-28",
-      "epaStandard": "Further Education College (FE College, ages 16 to 99 Full time: 18.5 hours per week)",
-      "applicationUrl": "https://teaching-vacancies.service.gov.uk/jobs/industry-placement-advisor",
-      "description": "Official Further Education vacancy from GOV.UK Teaching Vacancies at North Warwickshire and South Leicestershire College, Blaby Road, South Wigston, LE18 4PH. FE College, ages 16 to 99 Full time: 18.5 hours per week.",
-      "requirements": "See the full advert on GOV.UK for qualifications and experience required.",
-      "source": "GOV.UK Teaching & FE Vacancies"
-    },
     {
       "id": "fe-govuk-teacher-of-social-science-fixed-term-wqe-and-regent-college-group",
       "title": "Teacher of Social Science (Fixed Term)",
