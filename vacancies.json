@@ -1,56 +1,18 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-13T02:56:06.947Z",
-    "lastUpdatedFormatted": "13 December 2026 at 02:56 UTC",
+    "lastUpdated": "2026-12-13T20:26:15.551Z",
+    "lastUpdatedFormatted": "13 December 2026 at 20:26 UTC",
     "sourceName": "GOV.UK Find an Apprenticeship & Teaching Vacancies in FE Colleges",
     "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeships?routeIds=9&distance=10&routePath=Location",
     "schedule": "Daily at 06:00 UTC (GitHub Actions)",
-    "totalActive": 445,
+    "totalActive": 443,
     "status": "active",
     "syncLog": [
       "Apprenticeships: 50 live vacancies fetched.",
-      "FE college jobs: 401 live vacancies fetched."
+      "FE college jobs: 399 live vacancies fetched."
     ]
   },
   "vacancies": [
-    {
-      "id": "fe-govuk-course-leader-and-lecturer-electrical-installation",
-      "title": "Course Leader and Lecturer - Electrical Installation",
-      "employer": "Newbury College",
-      "location": "Newbury College, Newbury College, Monks Lane, Newbury, Berkshire, RG14 7TD",
-      "borough": "Newbury College, Newbury College, Monks Lane, Newbury, Berkshire, RG14 7TD",
-      "category": "FE College & Teaching",
-      "level": "FE College Leadership & Management",
-      "levelCode": "FE College",
-      "discipline": "Electrical",
-      "salary": "Pay scale Up to £42,000",
-      "closingDate": "2026-12-13",
-      "postedDate": "2026-11-20",
-      "epaStandard": "Further Education College (FE College, ages 14 to 99 Full time: Monday - Friday)",
-      "applicationUrl": "https://teaching-vacancies.service.gov.uk/jobs/course-leader-and-lecturer-electrical-installation",
-      "description": "Official Further Education vacancy from GOV.UK Teaching Vacancies at Newbury College, Newbury College, Monks Lane, Newbury, Berkshire, RG14 7TD. FE College, ages 14 to 99 Full time: Monday - Friday.",
-      "requirements": "See the full advert on GOV.UK for qualifications and experience required.",
-      "source": "GOV.UK Teaching & FE Vacancies"
-    },
-    {
-      "id": "fe-govuk-plumbing-course-leader-and-lecturer",
-      "title": "Plumbing Course Leader and Lecturer",
-      "employer": "Newbury College",
-      "location": "Newbury College, Newbury College, Monks Lane, Newbury, Berkshire, RG14 7TD",
-      "borough": "Newbury College, Newbury College, Monks Lane, Newbury, Berkshire, RG14 7TD",
-      "category": "FE College & Teaching",
-      "level": "FE College Leadership & Management",
-      "levelCode": "FE College",
-      "discipline": "Construction & Trades",
-      "salary": "Pay scale up to £42,000",
-      "closingDate": "2026-12-13",
-      "postedDate": "2026-11-20",
-      "epaStandard": "Further Education College (FE College, ages 14 to 99 Full time: Full time Monday - Friday)",
-      "applicationUrl": "https://teaching-vacancies.service.gov.uk/jobs/plumbing-course-leader-and-lecturer",
-      "description": "Official Further Education vacancy from GOV.UK Teaching Vacancies at Newbury College, Newbury College, Monks Lane, Newbury, Berkshire, RG14 7TD. FE College, ages 14 to 99 Full time: Full time Monday - Friday.",
-      "requirements": "See the full advert on GOV.UK for qualifications and experience required.",
-      "source": "GOV.UK Teaching & FE Vacancies"
-    },
     {
       "id": "fe-govuk-lecturer-in-foundation-learning",
       "title": "Lecturer in Foundation Learning",
@@ -3254,7 +3216,7 @@
       "levelCode": "FE College",
       "discipline": "Other FE Roles",
       "salary": "£57,973 per annum",
-      "closingDate": "2027-01-03",
+      "closingDate": "2026-12-13",
       "postedDate": "2026-12-12",
       "epaStandard": "Further Education College (FE College, ages 16 to 99 Full time: 37 hours - Monday to Friday)",
       "applicationUrl": "https://teaching-vacancies.service.gov.uk/jobs/head-east-surrey-college",
