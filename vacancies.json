@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-20T11:14:37.399Z",
-    "lastUpdatedFormatted": "20 December 2026 at 11:14 UTC",
+    "lastUpdated": "2026-12-20T16:14:21.290Z",
+    "lastUpdatedFormatted": "20 December 2026 at 16:14 UTC",
     "sourceName": "GOV.UK Find an Apprenticeship & Teaching Vacancies in FE Colleges",
     "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeships?routeIds=9&distance=10&routePath=Location",
     "schedule": "Daily at 06:00 UTC (GitHub Actions)",
@@ -13,25 +13,6 @@
     ]
   },
   "vacancies": [
-    {
-      "id": "fe-govuk-learning-support-worker-nuneaton-campus",
-      "title": "Learning Support Worker - Nuneaton Campus",
-      "employer": "North Warwickshire and South Leicestershire College",
-      "location": "North Warwickshire and South Leicestershire College, Hinckley Road, Nuneaton, Warwickshire, CV11 6BH",
-      "borough": "North Warwickshire and South Leicestershire College, Hinckley Road, Nuneaton, Warwickshire, CV11 6BH",
-      "category": "FE College & Teaching",
-      "level": "FE College Support Staff",
-      "levelCode": "FE College",
-      "discipline": "Learning Support & SEND",
-      "salary": "Actual salary £15,657 - £16,394",
-      "closingDate": "2026-12-20",
-      "postedDate": "2026-12-08",
-      "epaStandard": "Further Education College (FE College, ages 16 to 99 Part time: The role is 30 hours per week, 35 weeks per year.)",
-      "applicationUrl": "https://teaching-vacancies.service.gov.uk/jobs/learning-support-worker-nuneaton-campus",
-      "description": "Official Further Education vacancy from GOV.UK Teaching Vacancies at North Warwickshire and South Leicestershire College, Hinckley Road, Nuneaton, Warwickshire, CV11 6BH. FE College, ages 16 to 99 Part time: The role is 30 hours per week, 35 weeks per year..",
-      "requirements": "See the full advert on GOV.UK for qualifications and experience required.",
-      "source": "GOV.UK Teaching & FE Vacancies"
-    },
     {
       "id": "fe-govuk-employer-engagement-advisor-capel-manor-college",
       "title": "Employer Engagement Advisor",
@@ -2328,6 +2309,25 @@
       "epaStandard": "Further Education College (FE College, ages 14 to 99 Full time: Monday to Friday)",
       "applicationUrl": "https://teaching-vacancies.service.gov.uk/jobs/safeguarding-officer-luminate-education-group-leeds-west-yorkshire",
       "description": "Official Further Education vacancy from GOV.UK Teaching Vacancies at Luminate Education Group, Park Lane, Leeds, West Yorkshire, LS3 1AA. FE College, ages 14 to 99 Full time: Monday to Friday.",
+      "requirements": "See the full advert on GOV.UK for qualifications and experience required.",
+      "source": "GOV.UK Teaching & FE Vacancies"
+    },
+    {
+      "id": "fe-govuk-programme-manager-tec",
+      "title": "Programme Manager TEC",
+      "employer": "East Surrey College",
+      "location": "East Surrey College, Gatton Point, Redhill, Surrey, RH1 2JX",
+      "borough": "East Surrey College, Gatton Point, Redhill, Surrey, RH1 2JX",
+      "category": "FE College & Teaching",
+      "level": "FE College Leadership & Management",
+      "levelCode": "FE College",
+      "discipline": "Other FE Roles",
+      "salary": "£48,574 to £54,665 per annum (depending on qualifications, skills and experience)",
+      "closingDate": "2027-01-03",
+      "postedDate": "2026-12-20",
+      "epaStandard": "Further Education College (FE College, ages 16 to 99 Full time: 37 hours - Monday to Friday)",
+      "applicationUrl": "https://teaching-vacancies.service.gov.uk/jobs/programme-manager-tec",
+      "description": "Official Further Education vacancy from GOV.UK Teaching Vacancies at East Surrey College, Gatton Point, Redhill, Surrey, RH1 2JX. FE College, ages 16 to 99 Full time: 37 hours - Monday to Friday.",
       "requirements": "See the full advert on GOV.UK for qualifications and experience required.",
       "source": "GOV.UK Teaching & FE Vacancies"
     },
