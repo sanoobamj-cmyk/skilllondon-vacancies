@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-19T16:00:03.990Z",
-    "lastUpdatedFormatted": "19 December 2026 at 16:00 UTC",
+    "lastUpdated": "2026-12-20T11:14:37.399Z",
+    "lastUpdatedFormatted": "20 December 2026 at 11:14 UTC",
     "sourceName": "GOV.UK Find an Apprenticeship & Teaching Vacancies in FE Colleges",
     "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeships?routeIds=9&distance=10&routePath=Location",
     "schedule": "Daily at 06:00 UTC (GitHub Actions)",
@@ -13,25 +13,6 @@
     ]
   },
   "vacancies": [
-    {
-      "id": "fe-govuk-deputy-head-business-and-aat",
-      "title": "Deputy Head Business and AAT",
-      "employer": "Waltham Forest College",
-      "location": "Waltham Forest College, Forest Road, London, E17 4JB",
-      "borough": "Waltham Forest College, Forest Road, London, E17 4JB",
-      "category": "FE College & Teaching",
-      "level": "FE College Leadership & Management",
-      "levelCode": "FE College",
-      "discipline": "Business, Law & Tourism",
-      "salary": "£47,923 - £52,187",
-      "closingDate": "2026-12-20",
-      "postedDate": "2026-12-04",
-      "epaStandard": "Further Education College (FE College, ages 16 to 99 Full time)",
-      "applicationUrl": "https://teaching-vacancies.service.gov.uk/jobs/deputy-head-business-and-aat",
-      "description": "Official Further Education vacancy from GOV.UK Teaching Vacancies at Waltham Forest College, Forest Road, London, E17 4JB. FE College, ages 16 to 99 Full time.",
-      "requirements": "See the full advert on GOV.UK for qualifications and experience required.",
-      "source": "GOV.UK Teaching & FE Vacancies"
-    },
     {
       "id": "fe-govuk-learning-support-worker-nuneaton-campus",
       "title": "Learning Support Worker - Nuneaton Campus",
@@ -9434,6 +9415,25 @@
       "epaStandard": "Further Education College (FE College, ages 16 to 99 Part time)",
       "applicationUrl": "https://teaching-vacancies.service.gov.uk/jobs/b049-recreational-drawing-painting-tutor",
       "description": "Official Further Education vacancy from GOV.UK Teaching Vacancies at Gloucestershire College, Llanthony Road, Gloucester, GL2 5JQ. FE College, ages 16 to 99 Part time.",
+      "requirements": "See the full advert on GOV.UK for qualifications and experience required.",
+      "source": "GOV.UK Teaching & FE Vacancies"
+    },
+    {
+      "id": "fe-govuk-learning-support-specialist-social-emotional-and-mental-health",
+      "title": "Learning Support Specialist (Social, Emotional and Mental Health)",
+      "employer": "Shrewsbury College",
+      "location": "Shrewsbury College, Shrewsbury College, Shrewsbury, Shropshire, SY2 6PR",
+      "borough": "Shrewsbury College, Shrewsbury College, Shrewsbury, Shropshire, SY2 6PR",
+      "category": "FE College & Teaching",
+      "level": "FE College Support Staff",
+      "levelCode": "FE College",
+      "discipline": "Health, Care & Early Years",
+      "salary": "37844",
+      "closingDate": "2027-01-11",
+      "postedDate": "2026-12-17",
+      "epaStandard": "Further Education College (FE College, ages 16 to 99 Full time, term time: Monday - Friday)",
+      "applicationUrl": "https://teaching-vacancies.service.gov.uk/jobs/learning-support-specialist-social-emotional-and-mental-health",
+      "description": "Official Further Education vacancy from GOV.UK Teaching Vacancies at Shrewsbury College, Shrewsbury College, Shrewsbury, Shropshire, SY2 6PR. FE College, ages 16 to 99 Full time, term time: Monday - Friday.",
       "requirements": "See the full advert on GOV.UK for qualifications and experience required.",
       "source": "GOV.UK Teaching & FE Vacancies"
     },
