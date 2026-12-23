@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-22T18:04:02.517Z",
-    "lastUpdatedFormatted": "22 December 2026 at 18:04 UTC",
+    "lastUpdated": "2026-12-23T12:48:32.445Z",
+    "lastUpdatedFormatted": "23 December 2026 at 12:48 UTC",
     "sourceName": "GOV.UK Find an Apprenticeship & Teaching Vacancies in FE Colleges",
     "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeships?routeIds=9&distance=10&routePath=Location",
     "schedule": "Daily at 06:00 UTC (GitHub Actions)",
@@ -13,25 +13,6 @@
     ]
   },
   "vacancies": [
-    {
-      "id": "fe-govuk-lecturer-hospitality-colchester-institute",
-      "title": "Lecturer - Hospitality",
-      "employer": "Colchester Institute",
-      "location": "Colchester Institute, Sheepen Road, Colchester, Essex, CO3 3LL",
-      "borough": "Colchester Institute, Sheepen Road, Colchester, Essex, CO3 3LL",
-      "category": "FE College & Teaching",
-      "level": "FE College Lecturer / Teacher",
-      "levelCode": "FE College",
-      "discipline": "Hair, Beauty & Hospitality",
-      "salary": "Actual salary £23,461.26 to £25,656.54 per year",
-      "closingDate": "2026-12-23",
-      "postedDate": "2026-11-18",
-      "epaStandard": "Further Education College (FE College, ages 16 to 99 Part time: 25.9 Hours per week, 52 weeks a year)",
-      "applicationUrl": "https://teaching-vacancies.service.gov.uk/jobs/lecturer-hospitality-colchester-institute",
-      "description": "Official Further Education vacancy from GOV.UK Teaching Vacancies at Colchester Institute, Sheepen Road, Colchester, Essex, CO3 3LL. FE College, ages 16 to 99 Part time: 25.9 Hours per week, 52 weeks a year.",
-      "requirements": "See the full advert on GOV.UK for qualifications and experience required.",
-      "source": "GOV.UK Teaching & FE Vacancies"
-    },
     {
       "id": "fe-govuk-teaching-and-learning-coach-inclusion-north-east-surrey-college-of-technology-epsom-surrey",
       "title": "Teaching and Learning Coach - Inclusion",
@@ -2518,6 +2499,25 @@
       "epaStandard": "Further Education College (FE College, ages 16 to 99 Term time, part time: 18.5 hours per week, days to be confirmed, term time only)",
       "applicationUrl": "https://teaching-vacancies.service.gov.uk/jobs/educational-support-assistant-0-5-term-time-only",
       "description": "Official Further Education vacancy from GOV.UK Teaching Vacancies at Dudley College of Technology, The Broadway, Dudley, West Midlands, DY1 4AS. FE College, ages 16 to 99 Term time, part time: 18.5 hours per week, days to be confirmed, term time only.",
+      "requirements": "See the full advert on GOV.UK for qualifications and experience required.",
+      "source": "GOV.UK Teaching & FE Vacancies"
+    },
+    {
+      "id": "fe-govuk-health-and-safety-assistant-east-surrey-college",
+      "title": "Health and Safety Assistant",
+      "employer": "East Surrey College",
+      "location": "East Surrey College, Gatton Point, Redhill, Surrey, RH1 2JX",
+      "borough": "East Surrey College, Gatton Point, Redhill, Surrey, RH1 2JX",
+      "category": "FE College & Teaching",
+      "level": "FE College Support Staff",
+      "levelCode": "FE College",
+      "discipline": "Health, Care & Early Years",
+      "salary": "£29,564 per annum",
+      "closingDate": "2027-01-03",
+      "postedDate": "2026-12-22",
+      "epaStandard": "Further Education College (FE College, ages 16 to 99 Full time: 37 hours - Monday to Friday)",
+      "applicationUrl": "https://teaching-vacancies.service.gov.uk/jobs/health-and-safety-assistant-east-surrey-college",
+      "description": "Official Further Education vacancy from GOV.UK Teaching Vacancies at East Surrey College, Gatton Point, Redhill, Surrey, RH1 2JX. FE College, ages 16 to 99 Full time: 37 hours - Monday to Friday.",
       "requirements": "See the full advert on GOV.UK for qualifications and experience required.",
       "source": "GOV.UK Teaching & FE Vacancies"
     },
@@ -8393,6 +8393,25 @@
       "source": "GOV.UK Teaching & FE Vacancies"
     },
     {
+      "id": "fe-govuk-instructor-technician-in-carpentry-and-joinery-cs12562",
+      "title": "Instructor Technician in Carpentry and Joinery - CS12562",
+      "employer": "Warwickshire College Group",
+      "location": "Warwickshire College Group, Technology Dr,, Rugby, CV21 1AR",
+      "borough": "Warwickshire College Group, Technology Dr,, Rugby, CV21 1AR",
+      "category": "FE College & Teaching",
+      "level": "FE College Lecturer / Teacher",
+      "levelCode": "FE College",
+      "discipline": "Construction & Trades",
+      "salary": "£31,777 per annum",
+      "closingDate": "2027-01-10",
+      "postedDate": "2026-12-23",
+      "epaStandard": "Further Education College (FE College, ages 16 to 99 Full time: Monday-Friday)",
+      "applicationUrl": "https://teaching-vacancies.service.gov.uk/jobs/instructor-technician-in-carpentry-and-joinery-cs12562",
+      "description": "Official Further Education vacancy from GOV.UK Teaching Vacancies at Warwickshire College Group, Technology Dr,, Rugby, CV21 1AR. FE College, ages 16 to 99 Full time: Monday-Friday.",
+      "requirements": "See the full advert on GOV.UK for qualifications and experience required.",
+      "source": "GOV.UK Teaching & FE Vacancies"
+    },
+    {
       "id": "fe-govuk-a-level-teacher-history-politics",
       "title": "A Level Teacher - History/Politics",
       "employer": "Barnsley College",
@@ -9415,25 +9434,6 @@
       "epaStandard": "Further Education College (FE College, ages 16 to 99 Part time: 17 Hours per week (Tues-Thurs) starting January 2027)",
       "applicationUrl": "https://teaching-vacancies.service.gov.uk/jobs/res-music-lecturer-nsf000202",
       "description": "Official Further Education vacancy from GOV.UK Teaching Vacancies at RNN Group, Rotherham College, Eastwood Ln, Rotherham, S65 1EG. FE College, ages 16 to 99 Part time: 17 Hours per week (Tues-Thurs) starting January 2027.",
-      "requirements": "See the full advert on GOV.UK for qualifications and experience required.",
-      "source": "GOV.UK Teaching & FE Vacancies"
-    },
-    {
-      "id": "fe-govuk-learning-support-specialist-medical",
-      "title": "Learning Support Specialist (Medical)",
-      "employer": "Shrewsbury College",
-      "location": "Shrewsbury College, Shrewsbury College, Shrewsbury, Shropshire, SY2 6PR",
-      "borough": "Shrewsbury College, Shrewsbury College, Shrewsbury, Shropshire, SY2 6PR",
-      "category": "FE College & Teaching",
-      "level": "FE College Support Staff",
-      "levelCode": "FE College",
-      "discipline": "Learning Support & SEND",
-      "salary": "37844",
-      "closingDate": "2027-01-11",
-      "postedDate": "2026-12-17",
-      "epaStandard": "Further Education College (FE College, ages 16 to 99 Full time, term time: Monday - Friday)",
-      "applicationUrl": "https://teaching-vacancies.service.gov.uk/jobs/learning-support-specialist-medical",
-      "description": "Official Further Education vacancy from GOV.UK Teaching Vacancies at Shrewsbury College, Shrewsbury College, Shrewsbury, Shropshire, SY2 6PR. FE College, ages 16 to 99 Full time, term time: Monday - Friday.",
       "requirements": "See the full advert on GOV.UK for qualifications and experience required.",
       "source": "GOV.UK Teaching & FE Vacancies"
     },
