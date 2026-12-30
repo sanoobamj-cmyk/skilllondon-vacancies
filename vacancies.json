@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-30T13:16:48.912Z",
-    "lastUpdatedFormatted": "30 December 2026 at 13:16 UTC",
+    "lastUpdated": "2026-12-30T18:32:04.476Z",
+    "lastUpdatedFormatted": "30 December 2026 at 18:32 UTC",
     "sourceName": "GOV.UK Find an Apprenticeship & Teaching Vacancies in FE Colleges",
     "sourceUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeships?routeIds=9&distance=10&routePath=Location",
     "schedule": "Daily at 06:00 UTC (GitHub Actions)",
